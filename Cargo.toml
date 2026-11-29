@@ -106,7 +106,7 @@ clap                  = { version = "4.5", features = ["derive", "wrap_help"] }
 clap_complete         = "4.5"
 clap_mangen           = "0.3"
 anstyle               = "1.0"
-notify                = "8"
+notify                = "9"
 notify-debouncer-mini = "0.7"
 toml                  = "1.1"
 tempfile              = "3.27"
